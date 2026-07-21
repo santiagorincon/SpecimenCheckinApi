@@ -189,7 +189,24 @@
         ],
         "responses": {
           "200": {
-            "description": "OK"
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ManifestDetailDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ManifestDetailDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ManifestDetailDto"
+                }
+              }
+            }
           }
         }
       }
@@ -221,7 +238,24 @@
         ],
         "responses": {
           "200": {
-            "description": "OK"
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ManifestDetailDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ManifestDetailDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ManifestDetailDto"
+                }
+              }
+            }
           }
         }
       }
@@ -244,7 +278,24 @@
         ],
         "responses": {
           "200": {
-            "description": "OK"
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ManifestDetailDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ManifestDetailDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ManifestDetailDto"
+                }
+              }
+            }
           }
         }
       }
@@ -252,6 +303,41 @@
   },
   "components": {
     "schemas": {
+      "DiscrepancyDto": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "specimenId": {
+            "type": "string",
+            "format": "uuid",
+            "nullable": true
+          },
+          "type": {
+            "$ref": "#/components/schemas/DiscrepancyType"
+          },
+          "status": {
+            "$ref": "#/components/schemas/DiscrepancyStatus"
+          }
+        },
+        "additionalProperties": false
+      },
+      "DiscrepancyStatus": {
+        "enum": [
+          "open",
+          "resolved"
+        ],
+        "type": "string"
+      },
+      "DiscrepancyType": {
+        "enum": [
+          "missing",
+          "offManifest"
+        ],
+        "type": "string"
+      },
       "LoginRequest": {
         "type": "object",
         "properties": {
@@ -315,6 +401,13 @@
             "type": "array",
             "items": {
               "$ref": "#/components/schemas/SpecimenDto"
+            },
+            "nullable": true
+          },
+          "discrepancies": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/DiscrepancyDto"
             },
             "nullable": true
           }

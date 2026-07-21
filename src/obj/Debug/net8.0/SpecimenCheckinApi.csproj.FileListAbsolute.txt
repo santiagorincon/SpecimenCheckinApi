@@ -168,3 +168,4 @@ C:\PersonalRepos\SpecimenCheckinApi\src\obj\Debug\net8.0\SpecimenCheckinApi.pdb
 C:\PersonalRepos\SpecimenCheckinApi\src\obj\Debug\net8.0\SpecimenCheckinApi.genruntimeconfig.cache
 C:\PersonalRepos\SpecimenCheckinApi\src\obj\Debug\net8.0\ref\SpecimenCheckinApi.dll
 C:\PersonalRepos\SpecimenCheckinApi\src\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\PersonalRepos\SpecimenCheckinApi\src\obj\Debug\net8.0\SpecimenCheckinApi.sourcelink.json

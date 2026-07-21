@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SpecimenCheckinApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+817a5f69d81ee2d77020527232c0d9c1055cbf56")]
 [assembly: System.Reflection.AssemblyProductAttribute("SpecimenCheckinApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SpecimenCheckinApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -43,26 +43,38 @@ public class ManifestController : ControllerBase
     }
 
     [HttpPost("{id:guid}/specimens/{sid:guid}/receive")]
-    public async Task<IActionResult> Receive(Guid id, Guid sid)
+    public async Task<ActionResult<ManifestDetailDto>> Receive(Guid id, Guid sid)
     {
         await _service.ReceiveSpecimen(id, sid, _currentUser.LabId);
 
-        return NoContent();
+        var manifest = await _service.GetManifest(id, _currentUser.LabId);
+        if (manifest == null)
+            return NotFound();
+
+        return Ok(manifest);
     }
 
     [HttpPost("{id:guid}/specimens/{sid:guid}/flag")]
-    public async Task<IActionResult> Flag(Guid id, Guid sid)
+    public async Task<ActionResult<ManifestDetailDto>> Flag(Guid id, Guid sid)
     {
         await _service.FlagSpecimen(id, sid, _currentUser.LabId);
 
-        return NoContent();
+        var manifest = await _service.GetManifest(id, _currentUser.LabId);
+        if (manifest == null)
+            return NotFound();
+
+        return Ok(manifest);
     }
 
     [HttpPost("{id:guid}/close")]
-    public async Task<IActionResult> Close(Guid id)
+    public async Task<ActionResult<ManifestDetailDto>> Close(Guid id)
     {
         await _service.CloseManifest(id, _currentUser.LabId);
 
-        return NoContent();
+        var manifest = await _service.GetManifest(id, _currentUser.LabId);
+        if (manifest == null)
+            return NotFound();
+
+        return Ok(manifest);
     }
 }

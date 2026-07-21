@@ -19,4 +19,6 @@ public class ManifestDetailDto
     public int OpenDiscrepancies { get; set; }
 
     public List<SpecimenDto> Specimens { get; set; } = [];
+
+    public List<DiscrepancyDto> Discrepancies { get; set; } = [];
 }

@@ -3,64 +3,20 @@
   "WorkspaceRootPath": "C:\\PersonalRepos\\SpecimenCheckinApi\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|c:\\personalrepos\\specimencheckinapi\\src\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|solutionrelative:src\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|c:\\personalrepos\\specimencheckinapi\\src\\application\\services\\manifestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|solutionrelative:src\\application\\services\\manifestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|c:\\personalrepos\\specimencheckinapi\\src\\domain\\enums\\specimenstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|solutionrelative:src\\domain\\enums\\specimenstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|c:\\personalrepos\\specimencheckinapi\\src\\infrastructure\\repositories\\discrepancyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|solutionrelative:src\\infrastructure\\repositories\\discrepancyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|c:\\personalrepos\\specimencheckinapi\\src\\domain\\entities\\manifest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|solutionrelative:src\\domain\\entities\\manifest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|c:\\personalrepos\\specimencheckinapi\\src\\domain\\interfaces\\idiscrepancyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|solutionrelative:src\\domain\\interfaces\\idiscrepancyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|c:\\personalrepos\\specimencheckinapi\\src\\api\\controllers\\manifestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|solutionrelative:src\\api\\controllers\\manifestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|c:\\personalrepos\\specimencheckinapi\\src\\infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|solutionrelative:src\\infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|c:\\personalrepos\\specimencheckinapi\\src\\application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|solutionrelative:src\\application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|c:\\personalrepos\\specimencheckinapi\\src\\infrastructure\\authentication\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|solutionrelative:src\\infrastructure\\authentication\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|c:\\personalrepos\\specimencheckinapi\\src\\infrastructure\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|solutionrelative:src\\infrastructure\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|c:\\personalrepos\\specimencheckinapi\\src\\infrastructure\\repositories\\labrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|solutionrelative:src\\infrastructure\\repositories\\labrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|c:\\personalrepos\\specimencheckinapi\\src\\infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|solutionrelative:src\\infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|c:\\personalrepos\\specimencheckinapi\\src\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|solutionrelative:src\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|c:\\personalrepos\\specimencheckinapi\\src\\domain\\entities\\lab.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|solutionrelative:src\\domain\\entities\\lab.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|c:\\personalrepos\\specimencheckinapi\\src\\domain\\interfaces\\ilabrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|solutionrelative:src\\domain\\interfaces\\ilabrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|c:\\personalrepos\\specimencheckinapi\\src\\infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D8A388AC-8C87-4549-0DB5-CF944C07AA01}|src\\SpecimenCheckinApi.csproj|solutionrelative:src\\infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -70,201 +26,58 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "SpecimenStatus.cs",
-              "DocumentMoniker": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\Domain\\Enums\\SpecimenStatus.cs",
-              "RelativeDocumentMoniker": "src\\Domain\\Enums\\SpecimenStatus.cs",
-              "ToolTip": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\Domain\\Enums\\SpecimenStatus.cs",
-              "RelativeToolTip": "src\\Domain\\Enums\\SpecimenStatus.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "IDiscrepancyRepository.cs",
+              "DocumentMoniker": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\Domain\\Interfaces\\IDiscrepancyRepository.cs",
+              "RelativeDocumentMoniker": "src\\Domain\\Interfaces\\IDiscrepancyRepository.cs",
+              "ToolTip": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\Domain\\Interfaces\\IDiscrepancyRepository.cs",
+              "RelativeToolTip": "src\\Domain\\Interfaces\\IDiscrepancyRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-21T05:57:29.583Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ManifestController.cs",
-              "DocumentMoniker": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\API\\Controllers\\ManifestController.cs",
-              "RelativeDocumentMoniker": "src\\API\\Controllers\\ManifestController.cs",
-              "ToolTip": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\API\\Controllers\\ManifestController.cs",
-              "RelativeToolTip": "src\\API\\Controllers\\ManifestController.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAgwBwAAAAsAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-21T05:38:15.975Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "UserRepository.cs",
-              "DocumentMoniker": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\Infrastructure\\Repositories\\UserRepository.cs",
-              "RelativeDocumentMoniker": "src\\Infrastructure\\Repositories\\UserRepository.cs",
-              "ToolTip": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\Infrastructure\\Repositories\\UserRepository.cs",
-              "RelativeToolTip": "src\\Infrastructure\\Repositories\\UserRepository.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBsAAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-21T05:06:45.883Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "JwtService.cs",
-              "DocumentMoniker": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\Infrastructure\\Authentication\\JwtService.cs",
-              "RelativeDocumentMoniker": "src\\Infrastructure\\Authentication\\JwtService.cs",
-              "ToolTip": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\Infrastructure\\Authentication\\JwtService.cs",
-              "RelativeToolTip": "src\\Infrastructure\\Authentication\\JwtService.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAAwCIAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-21T04:54:29.992Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\API\\Program.cs",
-              "RelativeDocumentMoniker": "src\\API\\Program.cs",
-              "ToolTip": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\API\\Program.cs",
-              "RelativeToolTip": "src\\API\\Program.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAAAC8AAABCAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-21T03:25:56.124Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "AuthService.cs",
-              "DocumentMoniker": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\Application\\Services\\AuthService.cs",
-              "RelativeDocumentMoniker": "src\\Application\\Services\\AuthService.cs",
-              "ToolTip": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\Application\\Services\\AuthService.cs",
-              "RelativeToolTip": "src\\Application\\Services\\AuthService.cs",
-              "ViewState": "AgIAADcAAAAAAAAAAAAvwEEAAAAzAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-21T03:19:35.369Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "DbSeeder.cs",
-              "DocumentMoniker": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\Infrastructure\\Data\\DbSeeder.cs",
-              "RelativeDocumentMoniker": "src\\Infrastructure\\Data\\DbSeeder.cs",
-              "ToolTip": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\Infrastructure\\Data\\DbSeeder.cs",
-              "RelativeToolTip": "src\\Infrastructure\\Data\\DbSeeder.cs",
-              "ViewState": "AgIAADEAAAAAAAAAAAAAADcAAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-21T03:12:57.7Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Manifest.cs",
-              "DocumentMoniker": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\Domain\\Entities\\Manifest.cs",
-              "RelativeDocumentMoniker": "src\\Domain\\Entities\\Manifest.cs",
-              "ToolTip": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\Domain\\Entities\\Manifest.cs",
-              "RelativeToolTip": "src\\Domain\\Entities\\Manifest.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBUAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-21T03:07:32.752Z",
+              "WhenOpened": "2026-07-21T14:48:50.821Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "DiscrepancyRepository.cs",
+              "DocumentMoniker": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\Infrastructure\\Repositories\\DiscrepancyRepository.cs",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\Repositories\\DiscrepancyRepository.cs",
+              "ToolTip": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\Infrastructure\\Repositories\\DiscrepancyRepository.cs",
+              "RelativeToolTip": "src\\Infrastructure\\Repositories\\DiscrepancyRepository.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowDUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T14:46:56.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "ManifestService.cs",
               "DocumentMoniker": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\Application\\Services\\ManifestService.cs",
               "RelativeDocumentMoniker": "src\\Application\\Services\\ManifestService.cs",
               "ToolTip": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\Application\\Services\\ManifestService.cs",
               "RelativeToolTip": "src\\Application\\Services\\ManifestService.cs",
-              "ViewState": "AgIAACAAAAAAAAAAAAAvwDoAAAAsAAAAAAAAAA==",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAIwIMAAABDAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-21T02:30:21.115Z",
+              "WhenOpened": "2026-07-21T14:42:04.46Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\Infrastructure\\Data\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "src\\Infrastructure\\Data\\AppDbContext.cs",
-              "ToolTip": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\Infrastructure\\Data\\AppDbContext.cs",
-              "RelativeToolTip": "src\\Infrastructure\\Data\\AppDbContext.cs",
-              "ViewState": "AgIAAEEAAAAAAAAAAAAuwAgAAAAFAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "ManifestController.cs",
+              "DocumentMoniker": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\API\\Controllers\\ManifestController.cs",
+              "RelativeDocumentMoniker": "src\\API\\Controllers\\ManifestController.cs",
+              "ToolTip": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\API\\Controllers\\ManifestController.cs",
+              "RelativeToolTip": "src\\API\\Controllers\\ManifestController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAwwEcAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-21T01:35:56.06Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Lab.cs",
-              "DocumentMoniker": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\Domain\\Entities\\Lab.cs",
-              "RelativeDocumentMoniker": "src\\Domain\\Entities\\Lab.cs",
-              "ToolTip": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\Domain\\Entities\\Lab.cs",
-              "RelativeToolTip": "src\\Domain\\Entities\\Lab.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-21T01:34:51.064Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "LabRepository.cs",
-              "DocumentMoniker": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\Infrastructure\\Repositories\\LabRepository.cs",
-              "RelativeDocumentMoniker": "src\\Infrastructure\\Repositories\\LabRepository.cs",
-              "ToolTip": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\Infrastructure\\Repositories\\LabRepository.cs",
-              "RelativeToolTip": "src\\Infrastructure\\Repositories\\LabRepository.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAqwBgAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-21T01:05:44.285Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\appsettings.json",
-              "RelativeDocumentMoniker": "src\\appsettings.json",
-              "ToolTip": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\appsettings.json",
-              "RelativeToolTip": "src\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-07-21T01:51:19.663Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "DependencyInjection.cs",
-              "DocumentMoniker": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\Infrastructure\\DependencyInjection.cs",
-              "RelativeDocumentMoniker": "src\\Infrastructure\\DependencyInjection.cs",
-              "ToolTip": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\Infrastructure\\DependencyInjection.cs",
-              "RelativeToolTip": "src\\Infrastructure\\DependencyInjection.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA4AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-21T01:06:15.876Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "ILabRepository.cs",
-              "DocumentMoniker": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\Domain\\Interfaces\\ILabRepository.cs",
-              "RelativeDocumentMoniker": "src\\Domain\\Interfaces\\ILabRepository.cs",
-              "ToolTip": "C:\\PersonalRepos\\SpecimenCheckinApi\\src\\Domain\\Interfaces\\ILabRepository.cs",
-              "RelativeToolTip": "src\\Domain\\Interfaces\\ILabRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAAPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-21T00:57:43.069Z",
+              "WhenOpened": "2026-07-21T05:38:15.975Z",
               "EditorCaption": ""
             }
           ]

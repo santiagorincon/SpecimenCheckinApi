@@ -36,4 +36,25 @@ public class DiscrepancyRepository : IDiscrepancyRepository
 
     public Task SaveChangesAsync()
         => _context.SaveChangesAsync();
+
+    public async Task ResolveAsync(Guid specimenId)
+    {
+        var discrepancy = await _context.Discrepancies.FirstOrDefaultAsync(x =>
+            x.SpecimenId == specimenId &&
+            x.Status == DiscrepancyStatus.Open);
+
+        if(discrepancy != null)
+        {
+            discrepancy.Status = DiscrepancyStatus.Resolved;
+        }
+    }
+
+    public async Task ResolveManifestAsync(Guid manifestId)
+    {
+        await _context.Discrepancies.Where(x =>
+            x.ManifestId == manifestId &&
+            x.Status == DiscrepancyStatus.Open)
+            .ExecuteUpdateAsync(setters => setters
+            .SetProperty(x => x.Status, DiscrepancyStatus.Resolved));
+    }
 }

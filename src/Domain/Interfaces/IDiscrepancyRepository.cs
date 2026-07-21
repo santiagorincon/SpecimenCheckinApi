@@ -8,7 +8,11 @@ public interface IDiscrepancyRepository
 
     Task AddAsync(Discrepancy discrepancy);
 
+    Task ResolveAsync(Guid specimenId);
+
     Task<int> CountOpenAsync(Guid manifestId);
+
+    Task ResolveManifestAsync(Guid manifestId);
 
     Task SaveChangesAsync();
 }

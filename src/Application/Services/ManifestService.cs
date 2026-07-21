@@ -63,8 +63,16 @@ public class ManifestService : IManifestService
                     Patient = s.Patient,
                     Status = s.Status
                 })
+                .OrderBy(s => s.Code)
                 .ToList(),
-            
+            Discrepancies = manifest.Discrepancies
+                .Select(d => new DiscrepancyDto
+                {
+                    Id = d.Id,
+                    SpecimenId = d.SpecimenId,
+                    Status = d.Status,
+                    Type = d.Type
+                }).ToList()
         };
     }
 
@@ -79,6 +87,11 @@ public class ManifestService : IManifestService
             return;
 
         specimen.Status = SpecimenStatus.Received;
+
+        if (await _discrepancyRepository.ExistsOpenAsync(specimenId))
+        {
+            await _discrepancyRepository.ResolveAsync(specimenId);
+        }
 
         await _specimenRepository.SaveChangesAsync();
     }
@@ -115,10 +128,15 @@ public class ManifestService : IManifestService
             throw new Exception("Manifest not found.");
 
         if (await _discrepancyRepository.CountOpenAsync(manifestId) > 0)
-            throw new InvalidOperationException(
-                "Cannot close manifest with open discrepancies.");
+        {
+            manifest.Status = ManifestStatus.ClosedWithDiscrepancy;
+            await _discrepancyRepository.ResolveManifestAsync(manifestId);
+        }
+        else
+        {
+            manifest.Status = ManifestStatus.Closed;
+        }
 
-        manifest.Status = ManifestStatus.Closed;
 
         await _manifestRepository.SaveChangesAsync();
     }
